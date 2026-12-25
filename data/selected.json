@@ -1,0 +1,569 @@
+{
+  "P1_fold1": {
+    "LR_center": {
+      "C": 100
+    },
+    "LR_median": {
+      "C": 10
+    },
+    "LR_mean": {
+      "C": 10
+    },
+    "SVC_center": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "SVC_median": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "SVC_mean": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "RF_center": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "RF_median": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "RF_mean": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "Shallow_center": {
+      "lr": 0.001,
+      "steps": 800
+    },
+    "Shallow_median": {
+      "lr": 0.0003,
+      "steps": 400
+    },
+    "Shallow_mean": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "Shallow_mean_aug": {
+      "lr": 0.0003,
+      "steps": 400
+    },
+    "DSFormer": {
+      "lr": 0.0001,
+      "steps": 250
+    },
+    "SSFTT": {
+      "lr": 0.001,
+      "steps": 100
+    },
+    "HyperRoPE-SST": {
+      "lr": 0.001,
+      "steps": 200
+    }
+  },
+  "P1_fold2": {
+    "LR_center": {
+      "C": 1000
+    },
+    "LR_median": {
+      "C": 100
+    },
+    "LR_mean": {
+      "C": 10
+    },
+    "SVC_center": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "SVC_median": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "SVC_mean": {
+      "C": 10.0,
+      "gamma": 0.004464285714285714
+    },
+    "RF_center": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "RF_median": {
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    "RF_mean": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "Shallow_center": {
+      "lr": 0.001,
+      "steps": 1600
+    },
+    "Shallow_median": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "Shallow_mean": {
+      "lr": 0.001,
+      "steps": 800
+    },
+    "Shallow_mean_aug": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "DSFormer": {
+      "lr": 0.0001,
+      "steps": 250
+    },
+    "SSFTT": {
+      "lr": 0.001,
+      "steps": 200
+    },
+    "HyperRoPE-SST": {
+      "lr": 0.001,
+      "steps": 100
+    }
+  },
+  "P1_fold3": {
+    "LR_center": {
+      "C": 1000
+    },
+    "LR_median": {
+      "C": 1000
+    },
+    "LR_mean": {
+      "C": 100
+    },
+    "SVC_center": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "SVC_median": {
+      "C": 10.0,
+      "gamma": 0.004464285714285714
+    },
+    "SVC_mean": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "RF_center": {
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    "RF_median": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "RF_mean": {
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    "Shallow_center": {
+      "lr": 0.0003,
+      "steps": 800
+    },
+    "Shallow_median": {
+      "lr": 0.001,
+      "steps": 400
+    },
+    "Shallow_mean": {
+      "lr": 0.001,
+      "steps": 800
+    },
+    "Shallow_mean_aug": {
+      "lr": 0.0003,
+      "steps": 800
+    },
+    "DSFormer": {
+      "lr": 0.0001,
+      "steps": 500
+    },
+    "SSFTT": {
+      "lr": 0.0003,
+      "steps": 100
+    },
+    "HyperRoPE-SST": {
+      "lr": 0.001,
+      "steps": 200
+    }
+  },
+  "P2_fold1": {
+    "LR_center": {
+      "C": 1000
+    },
+    "LR_median": {
+      "C": 1000
+    },
+    "LR_mean": {
+      "C": 1000
+    },
+    "SVC_center": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "SVC_median": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "SVC_mean": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "RF_center": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "RF_median": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "RF_mean": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "Shallow_center": {
+      "lr": 0.0003,
+      "steps": 800
+    },
+    "Shallow_median": {
+      "lr": 0.0003,
+      "steps": 800
+    },
+    "Shallow_mean": {
+      "lr": 0.0003,
+      "steps": 800
+    },
+    "Shallow_mean_aug": {
+      "lr": 0.0003,
+      "steps": 400
+    },
+    "DSFormer": {
+      "lr": 0.0001,
+      "steps": 500
+    },
+    "SSFTT": {
+      "lr": 0.001,
+      "steps": 200
+    },
+    "HyperRoPE-SST": {
+      "lr": 0.001,
+      "steps": 200
+    }
+  },
+  "P2_fold2": {
+    "LR_center": {
+      "C": 1
+    },
+    "LR_median": {
+      "C": 1
+    },
+    "LR_mean": {
+      "C": 10
+    },
+    "SVC_center": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "SVC_median": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "SVC_mean": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "RF_center": {
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    "RF_median": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "RF_mean": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 2
+    },
+    "Shallow_center": {
+      "lr": 0.001,
+      "steps": 800
+    },
+    "Shallow_median": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "Shallow_mean": {
+      "lr": 0.001,
+      "steps": 800
+    },
+    "Shallow_mean_aug": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "DSFormer": {
+      "lr": 0.0001,
+      "steps": 500
+    },
+    "SSFTT": {
+      "lr": 0.001,
+      "steps": 400
+    },
+    "HyperRoPE-SST": {
+      "lr": 0.001,
+      "steps": 200
+    }
+  },
+  "P2_fold3": {
+    "LR_center": {
+      "C": 1
+    },
+    "LR_median": {
+      "C": 1
+    },
+    "LR_mean": {
+      "C": 1
+    },
+    "SVC_center": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "SVC_median": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "SVC_mean": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "RF_center": {
+      "max_features": 0.5,
+      "min_samples_leaf": 2
+    },
+    "RF_median": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 2
+    },
+    "RF_mean": {
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    "Shallow_center": {
+      "lr": 0.0003,
+      "steps": 800
+    },
+    "Shallow_median": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "Shallow_mean": {
+      "lr": 0.001,
+      "steps": 1600
+    },
+    "Shallow_mean_aug": {
+      "lr": 0.001,
+      "steps": 1600
+    },
+    "DSFormer": {
+      "lr": 0.0001,
+      "steps": 500
+    },
+    "SSFTT": {
+      "lr": 0.001,
+      "steps": 400
+    },
+    "HyperRoPE-SST": {
+      "lr": 0.001,
+      "steps": 100
+    }
+  },
+  "P3_fold1": {
+    "LR_center": {
+      "C": 100
+    },
+    "LR_median": {
+      "C": 10
+    },
+    "LR_mean": {
+      "C": 1000
+    },
+    "SVC_center": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "SVC_median": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "SVC_mean": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "RF_center": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 2
+    },
+    "RF_median": {
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    "RF_mean": {
+      "max_features": 0.5,
+      "min_samples_leaf": 4
+    },
+    "Shallow_center": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "Shallow_median": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "Shallow_mean": {
+      "lr": 0.001,
+      "steps": 400
+    },
+    "Shallow_mean_aug": {
+      "lr": 0.001,
+      "steps": 800
+    },
+    "DSFormer": {
+      "lr": 0.0001,
+      "steps": 250
+    },
+    "SSFTT": {
+      "lr": 0.001,
+      "steps": 25
+    },
+    "HyperRoPE-SST": {
+      "lr": 0.001,
+      "steps": 100
+    }
+  },
+  "P3_fold2": {
+    "LR_center": {
+      "C": 100
+    },
+    "LR_median": {
+      "C": 10
+    },
+    "LR_mean": {
+      "C": 10
+    },
+    "SVC_center": {
+      "C": 100.0,
+      "gamma": 0.00044642857142857147
+    },
+    "SVC_median": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "SVC_mean": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "RF_center": {
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    "RF_median": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "RF_mean": {
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    "Shallow_center": {
+      "lr": 0.0003,
+      "steps": 800
+    },
+    "Shallow_median": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "Shallow_mean": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "Shallow_mean_aug": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "DSFormer": {
+      "lr": 0.0001,
+      "steps": 500
+    },
+    "SSFTT": {
+      "lr": 0.0003,
+      "steps": 200
+    },
+    "HyperRoPE-SST": {
+      "lr": 0.001,
+      "steps": 200
+    }
+  },
+  "P3_fold3": {
+    "LR_center": {
+      "C": 100
+    },
+    "LR_median": {
+      "C": 10
+    },
+    "LR_mean": {
+      "C": 10
+    },
+    "SVC_center": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "SVC_median": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "SVC_mean": {
+      "C": 100.0,
+      "gamma": 0.004464285714285714
+    },
+    "RF_center": {
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    "RF_median": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "RF_mean": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "Shallow_center": {
+      "lr": 0.0003,
+      "steps": 800
+    },
+    "Shallow_median": {
+      "lr": 0.0003,
+      "steps": 1600
+    },
+    "Shallow_mean": {
+      "lr": 0.001,
+      "steps": 800
+    },
+    "Shallow_mean_aug": {
+      "lr": 0.001,
+      "steps": 1600
+    },
+    "DSFormer": {
+      "lr": 0.0001,
+      "steps": 250
+    },
+    "SSFTT": {
+      "lr": 0.001,
+      "steps": 100
+    },
+    "HyperRoPE-SST": {
+      "lr": 0.001,
+      "steps": 100
+    }
+  }
+}

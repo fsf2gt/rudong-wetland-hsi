@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+*.npz
+!data/maps.npz
+*.tif
+*.dat
+*.hdr
+*.pt
+*.pth
+*.joblib

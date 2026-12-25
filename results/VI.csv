@@ -1,0 +1,14 @@
+model,hyperparameter,grid
+LR,C,"0.001, 0.01, 0.1, 1, 10, 100, 1000"
+SVC,C,"0.1, 1.0, 10.0, 100.0"
+SVC,gamma,"0.1/224, 1/224, 10/224"
+RF,max_features,"14, 112"
+RF,min_samples_leaf,"1, 2, 4"
+Shallow,learning_rate,"0.001, 0.0003"
+Shallow,updates,"25, 100, 400, 800, 1600"
+SSFTT,learning_rate,"0.001, 0.0003"
+SSFTT,updates,"25, 100, 200, 400"
+HyperRoPE-SST,learning_rate,"0.001, 0.0003"
+HyperRoPE-SST,updates,"100, 200"
+DSFormer,learning_rate,0.0001
+DSFormer,updates,"50, 100, 250, 500"

@@ -1,0 +1,133 @@
+{
+  "LR": {
+    "C_candidates": [
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ],
+    "solver": "lbfgs",
+    "logistic_fixed": {
+      "penalty": "l2",
+      "tol": 0.0001,
+      "max_iter": 5000,
+      "fit_intercept": true,
+      "class_weight": null
+    }
+  },
+  "RF": {
+    "random_forest_fixed": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "class_weight": null,
+      "random_state": 20261015,
+      "n_jobs": 2,
+      "bootstrap": true,
+      "criterion": "gini"
+    },
+    "candidates": [
+      {
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      {
+        "max_features": "sqrt",
+        "min_samples_leaf": 2
+      },
+      {
+        "max_features": "sqrt",
+        "min_samples_leaf": 4
+      },
+      {
+        "max_features": 0.5,
+        "min_samples_leaf": 1
+      },
+      {
+        "max_features": 0.5,
+        "min_samples_leaf": 2
+      },
+      {
+        "max_features": 0.5,
+        "min_samples_leaf": 4
+      }
+    ]
+  },
+  "SVC": {
+    "svc_C": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "svc_gamma_multipliers": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "svc_other": {
+      "kernel": "rbf",
+      "class_weight": null,
+      "probability": false,
+      "tol": 0.001,
+      "cache_size": 256
+    }
+  },
+  "Shallow": {
+    "rates": [
+      0.001,
+      0.0003
+    ],
+    "steps": [
+      25,
+      100,
+      400,
+      800,
+      1600
+    ]
+  },
+  "DSFormer": {
+    "size": 10,
+    "rates": [
+      0.0001
+    ],
+    "steps": [
+      50,
+      100,
+      250,
+      500
+    ],
+    "optimizer": "AdamW",
+    "weight_decay": 1e-05
+  },
+  "SSFTT": {
+    "size": 13,
+    "rates": [
+      0.001,
+      0.0003
+    ],
+    "steps": [
+      25,
+      100,
+      200,
+      400
+    ],
+    "optimizer": "Adam",
+    "weight_decay": 0
+  },
+  "HyperRoPE-SST": {
+    "size": 13,
+    "rates": [
+      0.001,
+      0.0003
+    ],
+    "steps": [
+      100,
+      200
+    ],
+    "optimizer": "Adam",
+    "weight_decay": 0
+  }
+}
