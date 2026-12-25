@@ -4,9 +4,12 @@ __pycache__/
 .venv/
 *.npz
 !data/maps.npz
+!data/spectra.npz
 *.tif
 *.dat
 *.hdr
 *.pt
 *.pth
 *.joblib
+.models/
+runs/

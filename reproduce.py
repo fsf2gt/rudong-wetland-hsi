@@ -1,4 +1,5 @@
 """Recompute the paper's results from target-level held-out predictions. Python 3.10+."""
+import argparse
 import csv
 import json
 from collections import Counter, defaultdict
@@ -9,11 +10,18 @@ if not __debug__:
     raise RuntimeError("Run without -O so integrity checks remain active.")
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
-OUT = ROOT / "results"
-OUT.mkdir(exist_ok=True)
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--predictions", type=Path, help="Complete predictions from train.py.")
+parser.add_argument("--output", type=Path, help="New directory for regenerated tables.")
+args = parser.parse_args()
+if args.predictions is not None and args.output is None:
+    parser.error("--predictions requires --output to preserve the archived results")
+OUT = args.output if args.output is not None else ROOT / "results"
+OUT.mkdir(parents=True, exist_ok=args.output is None)
 
 def read(name):
-    with (DATA / name).open(encoding="utf-8", newline="") as f:
+    path = args.predictions if name == "predictions.csv" and args.predictions else DATA / name
+    with path.open(encoding="utf-8", newline="") as f:
         return list(csv.reader(f))[1:]
 
 def save(name, columns, records):
